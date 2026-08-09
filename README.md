@@ -1,20 +1,39 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+Wonder & Co. Toyshop
 
-# Run and deploy your AI Studio app
+A modern, responsive toyshop storefront built as a front-end project with React, TypeScript, Vite, and SCSS.
 
-This contains everything you need to run your app locally.
+Features
+Responsive storefront for desktop, tablet, and mobile
+Product listing and product detail pages
+Product filtering and sorting
+Shopping cart and quantity controls
+Wishlist
+Search overlay
+Custom dropdown/select components
+FAQ and accordion sections
+Responsive navigation and mobile menu
+Collections and journal sections
+Checkout and order confirmation UI
+Reusable component architecture
+Tech Stack
+React
+TypeScript
+Vite
+SCSS / CSS Modules
+Bun
+Getting Started
 
-View your app in AI Studio: https://ai.studio/apps/b124bc6e-e323-4984-835d-1a1b233f2f88
+Install dependencies:
 
-## Run Locally
+bun install
 
-**Prerequisites:**  Node.js
+Start the development server:
 
+bun run dev
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Build for production:
+
+bun run build
+Status
+
+This is a front-end mock e-commerce project. Product, cart, and checkout functionality use local/mock data and are not connected to a production backend.
