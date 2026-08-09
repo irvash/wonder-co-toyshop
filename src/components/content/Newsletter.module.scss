@@ -1,0 +1,72 @@
+@use '../../styles/mixins.scss' as *;
+
+.section {
+  background-color: var(--color-warm-white);
+  border-top: 1px solid var(--color-border-light);
+  border-bottom: 1px solid var(--color-border-light);
+  padding: 80px 0;
+}
+
+.container {
+  @include container;
+  max-width: 680px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.5vw, 2.5rem);
+  color: var(--color-ink);
+}
+
+.copy {
+  font-size: 1.0625rem;
+  color: var(--color-soft-ink);
+  line-height: 1.5;
+}
+
+.form {
+  width: 100%;
+  max-width: 480px;
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.inputGroup {
+  display: flex;
+  gap: 8px;
+
+  @media (max-width: 480px) {
+    flex-direction: column;
+  }
+}
+
+.input {
+  flex: 1;
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  font-size: 0.9375rem;
+  outline: none;
+
+  &:focus {
+    border-color: var(--color-ink);
+  }
+}
+
+.successBox {
+  background-color: var(--color-leaf-light);
+  color: var(--color-success);
+  padding: 16px 24px;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

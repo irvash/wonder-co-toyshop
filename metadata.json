@@ -1,0 +1,6 @@
+{
+  "name": "Wonder & Co. Toyshop",
+  "description": "A curated premium toy retailer e-commerce experience with interactive catalog, wishlist, cart, and smooth checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
